@@ -1,5 +1,8 @@
 # Super Mario Galaxy 2 – New Nintendo 3DS
 
+<a href="https://discord.gg/bWfbfGHgR"><img src="https://raw.githubusercontent.com/Kondodude778/MKDD3DS/main/discord.jpg" alt="Join the project Discord" width="48" height="48"></a>
+<a href="https://youtube.com/@kondo778?si=5JdK2GbGC7HQ7mqK"><img src="https://raw.githubusercontent.com/Kondodude778/MKDD3DS/main/OIP%20%284%29.webp" alt="Visit the project YouTube channel" width="48" height="48"></a>
+
 An experimental native port of Super Mario Galaxy 2 for the New Nintendo 3DS family, built upon the foundations of GalaxyCTR by Im-Monee.
 
 This project aims to bring the original Wii experience to handheld hardware while maintaining smooth performance, faithful gameplay, and a dedicated Nintendo 3DS interface.
