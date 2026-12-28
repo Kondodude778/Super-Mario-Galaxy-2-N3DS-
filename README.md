@@ -24,7 +24,7 @@ This project aims to bring the original Wii experience to handheld hardware whil
 
 ## Development Status
 
-The project is currently in active development and has already achieved 60 FPS in testing. Further improvements to rendering, stability, gameplay accuracy, and performance are underway.
+The project is currently in active development and has already achieved 60 FPS in testing. Further improvements to rendering, stability, gameplay accuracy, and performance are underway. And many things are broken.
 
 Development is assisted by AI tools.
 
