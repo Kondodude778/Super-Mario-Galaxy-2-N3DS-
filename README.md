@@ -18,7 +18,6 @@ This project aims to bring the original Wii experience to handheld hardware whil
 
 ## Project Goals
 
-- Faithfully recreate the original game's galaxies, animations, effects, and audio.
 - Maintain smooth and consistent performance throughout the game.
 - Improve graphical accuracy and hardware compatibility.
 - Deliver an experience that feels like a proper Nintendo 3DS release.
