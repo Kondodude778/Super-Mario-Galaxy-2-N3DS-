@@ -57,8 +57,6 @@ Development is assisted by AI tools.
 ## Credits
 
 - **[Im-Monee](https://github.com/Im-Monee)** – Creator of [GalaxyCTR](https://github.com/Im-Monee/galaxyctr-beta), which serves as the foundation for this port.
-- **[SMGCommunity](https://github.com/SMGCommunity/Petari)** – Petari decompilation project.
-- **devkitPro and Citro3D contributors** – Nintendo 3DS development tools and libraries.
 - **Nintendo** – Original game, characters, music, and assets.
 
 Special thanks to Im-Monee for his incredible work on GalaxyCTR, without which this project would not have been possible.
