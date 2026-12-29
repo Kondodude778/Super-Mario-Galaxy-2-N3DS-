@@ -1,0 +1,6 @@
+preview/
+*.elf
+*.3dsx
+*.shbin
+*.smdh
+*.o

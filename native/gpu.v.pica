@@ -1,0 +1,18 @@
+.fvec proj[4]
+.constf unit(1.0,1.0,1.0,1.0)
+.out pos position
+.out clr color
+.out uv texcoord0
+.proc main
+ mov r0.xyz, v0
+ mov r0.w, unit.w
+ dp4 pos.x, proj[0], r0
+ dp4 pos.y, proj[1], r0
+ dp4 pos.z, proj[2], r0
+ dp4 pos.w, proj[3], r0
+ mov r1.xyz, v1
+ mov r1.w, unit.w
+ mov clr, r1
+ mov uv.xy, v2
+ end
+.end
